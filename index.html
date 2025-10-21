@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AMRA GREENTECH - Phone Repair, Mobile Spares, and Innovation Hub in Lucky Summer, Nairobi. Fixing Phones, Powering Innovation." />
+  <title>AMRA GREENTECH | Fixing Phones, Powering Innovation</title>
+  <style>
+    body {margin:0;font-family:'Poppins',sans-serif;background:#f4f4f4;color:#111;}
+    header {background:linear-gradient(to right,#00b894,#0984e3);color:white;text-align:center;padding:50px 20px;}
+    header h1 {font-size:2.5em;margin:0;}
+    header p {font-size:1.2em;}
+    nav {background:#111;display:flex;justify-content:center;flex-wrap:wrap;}
+    nav a {color:white;padding:15px 20px;text-decoration:none;transition:0.3s;}
+    nav a:hover {background:#00b894;}
+    section {padding:40px 20px;max-width:1000px;margin:auto;}
+    .services, .shop, .gallery, .contact, .booking {background:white;margin:30px 0;padding:30px;border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+    .banner {position:relative;text-align:center;color:white;}
+    .banner img {width:100%;border-radius:12px;filter:brightness(60%);} 
+    .banner .text {position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:2em;}
+    .whatsapp-btn {position:fixed;bottom:20px;right:20px;background:#25d366;color:white;border-radius:50%;padding:15px;box-shadow:0 4px 10px rgba(0,0,0,0.3);}
+    .whatsapp-btn img {width:40px;height:40px;}
+    footer {background:#111;color:white;text-align:center;padding:30px;margin-top:50px;}
+    form {display:flex;flex-direction:column;gap:15px;}
+    input, textarea, select {padding:10px;font-size:1em;border-radius:6px;border:1px solid #ccc;width:100%;}
+    button {background:#00b894;color:white;padding:10px;font-size:1em;border:none;border-radius:8px;cursor:pointer;}
+    button:hover {background:#019875;}
+    @media(max-width:600px){header h1{font-size:1.8em}.banner .text{font-size:1.2em}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AMRA GREENTECH</h1>
+    <p>Fixing Phones, Powering Innovation</p>
+  </header>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#booking">Book Repair</a>
+    <a href="#shop">Shop</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home" class="banner">
+    <img src="https://images.unsplash.com/photo-1603791440384-56cd371ee9a7" alt="Drone and Phone" />
+    <div class="text">Welcome to AMRA GREENTECH<br>Leading Mobile & Drone Innovation in Nairobi</div>
+  </section>
+
+  <section id="services" class="services">
+    <h2>🔧 Our Services</h2>
+    <ul>
+      <li>Phone Repairs – Screens, Charging Ports, Cameras, and more</li>
+      <li>Unlocking & Software Updates</li>
+      <li>Spare Parts & Accessories</li>
+      <li>Drone Repairs & Maintenance (Coming Soon)</li>
+    </ul>
+  </section>
+
+  <section id="booking" class="booking">
+    <h2>📱 Book a Repair</h2>
+    <p>Fill in your details below and we’ll confirm your repair booking instantly via WhatsApp.</p>
+    <form id="bookingForm">
+      <input type="text" id="name" placeholder="Your Full Name" required>
+      <input type="text" id="phone" placeholder="Your Phone Number" required>
+      <input type="text" id="device" placeholder="Phone/Device Model" required>
+      <select id="issue" required>
+        <option value="">Select Issue</option>
+        <option>Screen Replacement</option>
+        <option>Charging Problem</option>
+        <option>Battery Replacement</option>
+        <option>Software/Unlock</option>
+        <option>Other Issue</option>
+      </select>
+      <textarea id="details" placeholder="Describe the problem..." rows="4"></textarea>
+      <button type="submit">💬 Send Booking via WhatsApp</button>
+    </form>
+  </section>
+
+  <section id="shop" class="shop">
+    <h2>🛒 Mobile Spares & Accessories</h2>
+    <p>We sell high-quality screens, chargers, batteries, cases, earphones, and more. Visit our shop in Lucky Summer or order directly.</p>
+    <a href="https://wa.me/254740957142?text=Hi%20AMRA%20GREENTECH!%20I%20want%20to%20order%20a%20part." target="_blank" style="background:#0984e3;color:white;padding:10px 20px;text-decoration:none;border-radius:8px;">💬 Order via WhatsApp</a>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <h2>📸 Gallery</h2>
+    <p>Check out our work and satisfied clients.</p>
+    <img src="" alt="Repair Bench" style="width:100%;border-radius:10px;margin-bottom:15px;">
+    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="Shop Tools" style="width:100%;border-radius:10px;">
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>📞 Contact Us</h2>
+    <p><strong>Location:</strong> Lucky Summer, Nairobi</p>
+    <p><strong>Phone:</strong> 0740 957 142</p>
+    <p><strong>Till Number:</strong> 0740957142 (M-Pesa)</p>
+    <p><strong>Email:</strong> info@amragreentech.co.ke</p>
+    <p><strong>Hours:</strong> Mon–Sat: 8:00 AM – 8:00 PM</p>
+    <p>
+      <a href="https://wa.me/254740957142" target="_blank" style="background:#25d366;color:white;padding:10px 20px;text-decoration:none;border-radius:8px;">💬 Chat on WhatsApp</a>
+    </p>
+  </section>
+
+  <a class="whatsapp-btn" href="https://wa.me/254740957142" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp"></a>
+
+  <footer>
+    <p>© 2025 AMRA GREENTECH | Fixing Phones, Powering Innovation | Lucky Summer, Nairobi</p>
+  </footer>
+
+  <script>
+    document.getElementById("bookingForm").addEventListener("submit", function(e){
+      e.preventDefault();
+      const name = document.getElementById("name").value;
+      const phone = document.getElementById("phone").value;
+      const device = document.getElementById("device").value;
+      const issue = document.getElementById("issue").value;
+      const details = document.getElementById("details").value;
+
+      const message = `Hi AMRA GREENTECH!%0A%0AI want to book a repair.%0A%0A👤 Name: ${name}%0A📞 Phone: ${phone}%0A📱 Device: ${device}%0A⚙️ Issue: ${issue}%0A📝 Details: ${details}`;
+      window.open(`https://wa.me/254740957142?text=${message}`, "_blank");
+    });
+  </script>
+</body>
+</html>
